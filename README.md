@@ -29,6 +29,7 @@ Amíg a `_config.yml`-ben `launched: false` áll, a keresők nem indexelik az ol
 | `_config.yml` | Az oldal beállításai: név, cím, launched kapcsoló |
 | `_layouts/`, `_includes/` | Sablonok. Ezekhez általában nem kell nyúlni. |
 | `tools/preview.py` | Offline előnézet. Claude ezzel ellenőrzi a kinézetet, neked nem kell. |
+| `tools/wmap/` | A W Trek térkép generátora (`python3 tools/wmap/build.py`). |
 
 ## Új útmutató
 
@@ -67,9 +68,9 @@ A betűk az oldal saját szerveréről töltődnek be (`assets/fonts/`, `assets/
 4. ✓ Porkbun DNS: a GitHub Pages rekordjai (4 A rekord + www CNAME). Ha a domain zöld pipát kapott, kapcsold be az *Enforce HTTPS*-t.
 5. ✓ Képek: a W Trek borítóképe (ez lesz a kártyakép is), plusz pár kép a cikkbe.
 6. ✓ Élesítés: `_config.yml` → `launched: true`. Ettől kezdve indexelhetik a keresők.
-7. Google Search Console → domain hozzáadása → sitemap beküldése (`https://rayappley.com/sitemap.xml`).
+7. ✓ Google Search Console: domain hozzáadva, sitemap beküldve (`https://rayappley.com/sitemap.xml`).
 
 ## Licencek
 
 - A fotók az enyémek.
-- Az OpenStreetMapből származó útvonal- és térképadatoknál fel kell tüntetni: „© OpenStreetMap contributors” (ODbL). Ha ilyen térkép kerül egy cikkbe, az ábra alatti feliratba írd bele. A W Trek térképe saját rajz, ahhoz nem kell.
+- Az OpenStreetMapből származó útvonal- és térképadatoknál fel kell tüntetni: „© OpenStreetMap contributors” (ODbL). Ha ilyen térkép kerül egy cikkbe, az ábra alatti feliratba írd bele. A W Trek térképe OSM-adatból készült (`tools/wmap/build.py` generálja), ezért a felirata tartalmazza ezt.
