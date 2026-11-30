@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Mirador de los Cóndores and Las Águilas</name>
+<desc>Mirador de los Cóndores and Las Águilas, one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.33738" lon="-72.88142"><name>Start: trailhead by the Visitor Center</name></wpt>
+<wpt lat="-49.33953" lon="-72.88030"><name>Mirador de los Cóndores</name></wpt>
+<wpt lat="-49.35033" lon="-72.87099"><name>Mirador de las Águilas</name></wpt>
+<trk><name>Mirador de los Cóndores and Las Águilas</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.33738" lon="-72.88142"/>
+<trkpt lat="-49.33748" lon="-72.88163"/>
+<trkpt lat="-49.33749" lon="-72.88182"/>
+<trkpt lat="-49.33729" lon="-72.88252"/>
+<trkpt lat="-49.33727" lon="-72.88286"/>
+<trkpt lat="-49.33763" lon="-72.88364"/>
+<trkpt lat="-49.33863" lon="-72.88519"/>
+<trkpt lat="-49.33894" lon="-72.88583"/>
+<trkpt lat="-49.33933" lon="-72.88492"/>
+<trkpt lat="-49.33944" lon="-72.88448"/>
+<trkpt lat="-49.33960" lon="-72.88426"/>
+<trkpt lat="-49.33995" lon="-72.88407"/>
+<trkpt lat="-49.34020" lon="-72.88405"/>
+<trkpt lat="-49.34059" lon="-72.88441"/>
+<trkpt lat="-49.34102" lon="-72.88460"/>
+<trkpt lat="-49.34128" lon="-72.88444"/>
+<trkpt lat="-49.34146" lon="-72.88426"/>
+<trkpt lat="-49.34178" lon="-72.88358"/>
+<trkpt lat="-49.34202" lon="-72.88263"/>
+<trkpt lat="-49.34194" lon="-72.88247"/>
+<trkpt lat="-49.34208" lon="-72.88237"/>
+<trkpt lat="-49.34198" lon="-72.88223"/>
+<trkpt lat="-49.34192" lon="-72.88198"/>
+<trkpt lat="-49.34149" lon="-72.88183"/>
+<trkpt lat="-49.34131" lon="-72.88146"/>
+<trkpt lat="-49.34129" lon="-72.88129"/>
+<trkpt lat="-49.34105" lon="-72.88101"/>
+<trkpt lat="-49.33985" lon="-72.88019"/>
+<trkpt lat="-49.33959" lon="-72.88009"/>
+<trkpt lat="-49.33953" lon="-72.88030"/>
+<trkpt lat="-49.33965" lon="-72.87999"/>
+<trkpt lat="-49.33984" lon="-72.87991"/>
+<trkpt lat="-49.33987" lon="-72.87970"/>
+<trkpt lat="-49.34007" lon="-72.87961"/>
+<trkpt lat="-49.34031" lon="-72.87968"/>
+<trkpt lat="-49.34132" lon="-72.87948"/>
+<trkpt lat="-49.34194" lon="-72.87898"/>
+<trkpt lat="-49.34224" lon="-72.87862"/>
+<trkpt lat="-49.34257" lon="-72.87793"/>
+<trkpt lat="-49.34251" lon="-72.87697"/>
+<trkpt lat="-49.34357" lon="-72.87484"/>
+<trkpt lat="-49.34392" lon="-72.87457"/>
+<trkpt lat="-49.34417" lon="-72.87454"/>
+<trkpt lat="-49.34485" lon="-72.87485"/>
+<trkpt lat="-49.34539" lon="-72.87576"/>
+<trkpt lat="-49.34605" lon="-72.87575"/>
+<trkpt lat="-49.34732" lon="-72.87455"/>
+<trkpt lat="-49.34836" lon="-72.87377"/>
+<trkpt lat="-49.34941" lon="-72.87233"/>
+<trkpt lat="-49.34982" lon="-72.87192"/>
+<trkpt lat="-49.35025" lon="-72.87128"/>
+<trkpt lat="-49.35034" lon="-72.87112"/>
+<trkpt lat="-49.35033" lon="-72.87099"/>
+</trkseg></trk></gpx>

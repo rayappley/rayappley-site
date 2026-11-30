@@ -12,7 +12,6 @@ country: Chile
 region: Torres del Paine
 walked: 2026. október
 updated: 2026. november
-byline: "Réka · 2026 októberében jártam ott · frissítve: 2026. november"
 summary: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: napról napra az útvonal, a kempingek, amiket foglaltunk, mennyibe került, és mit csinálnék másképp."
 description: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: útiterv napról napra, kempingek, záróidők és a valós költségek."
 route: "Central → Paine Grande, keletről nyugatra"
@@ -20,7 +19,7 @@ distance: 77 km
 days: "5"
 high_point: Mirador Las Torres
 sleep: "Saját sátor, 4 foglalt kempingben. Vadkempingezni tilos."
-best_months: November–március
+best_months: november–március
 permits: "Parkbelépő és kempingek, előre foglalva"
 hero: /assets/img/w-trek/base-de-las-torres.jpg
 card_image: /assets/img/w-trek/base-de-las-torres-card.jpg

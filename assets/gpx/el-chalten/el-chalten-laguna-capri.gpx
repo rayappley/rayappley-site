@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Laguna Capri and Mirador Fitz Roy</name>
+<desc>Laguna Capri and Mirador Fitz Roy, one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.32111" lon="-72.89454"><name>Fitz Roy trailhead (end of Av. San Martín)</name></wpt>
+<wpt lat="-49.31456" lon="-72.90130"><name>Mirador Río de las Vueltas</name></wpt>
+<wpt lat="-49.30285" lon="-72.92968"><name>Laguna Capri</name></wpt>
+<wpt lat="-49.30307" lon="-72.92920"><name>Campamento Laguna Capri</name></wpt>
+<wpt lat="-49.30023" lon="-72.92007"><name>Mirador Fitz Roy</name></wpt>
+<trk><name>Laguna Capri and Mirador Fitz Roy</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.32111" lon="-72.89454"/>
+<trkpt lat="-49.32065" lon="-72.89481"/>
+<trkpt lat="-49.32033" lon="-72.89489"/>
+<trkpt lat="-49.32020" lon="-72.89514"/>
+<trkpt lat="-49.32029" lon="-72.89569"/>
+<trkpt lat="-49.32026" lon="-72.89587"/>
+<trkpt lat="-49.32006" lon="-72.89618"/>
+<trkpt lat="-49.31979" lon="-72.89604"/>
+<trkpt lat="-49.31985" lon="-72.89628"/>
+<trkpt lat="-49.31981" lon="-72.89693"/>
+<trkpt lat="-49.32012" lon="-72.89707"/>
+<trkpt lat="-49.32011" lon="-72.89715"/>
+<trkpt lat="-49.31995" lon="-72.89728"/>
+<trkpt lat="-49.32005" lon="-72.89812"/>
+<trkpt lat="-49.31979" lon="-72.89823"/>
+<trkpt lat="-49.31977" lon="-72.89833"/>
+<trkpt lat="-49.31980" lon="-72.89845"/>
+<trkpt lat="-49.32005" lon="-72.89865"/>
+<trkpt lat="-49.32002" lon="-72.89882"/>
+<trkpt lat="-49.31978" lon="-72.89900"/>
+<trkpt lat="-49.31962" lon="-72.89892"/>
+<trkpt lat="-49.31942" lon="-72.89870"/>
+<trkpt lat="-49.31925" lon="-72.89835"/>
+<trkpt lat="-49.31913" lon="-72.89829"/>
+<trkpt lat="-49.31858" lon="-72.89852"/>
+<trkpt lat="-49.31846" lon="-72.89871"/>
+<trkpt lat="-49.31857" lon="-72.89887"/>
+<trkpt lat="-49.31852" lon="-72.89898"/>
+<trkpt lat="-49.31769" lon="-72.89898"/>
+<trkpt lat="-49.31698" lon="-72.89917"/>
+<trkpt lat="-49.31654" lon="-72.89871"/>
+<trkpt lat="-49.31646" lon="-72.89884"/>
+<trkpt lat="-49.31657" lon="-72.90003"/>
+<trkpt lat="-49.31665" lon="-72.90019"/>
+<trkpt lat="-49.31662" lon="-72.90037"/>
+<trkpt lat="-49.31641" lon="-72.90034"/>
+<trkpt lat="-49.31623" lon="-72.90062"/>
+<trkpt lat="-49.31594" lon="-72.90069"/>
+<trkpt lat="-49.31541" lon="-72.90116"/>
+<trkpt lat="-49.31513" lon="-72.90117"/>
+<trkpt lat="-49.31485" lon="-72.90141"/>
+<trkpt lat="-49.31472" lon="-72.90142"/>
+<trkpt lat="-49.31423" lon="-72.90202"/>
+<trkpt lat="-49.31420" lon="-72.90219"/>
+<trkpt lat="-49.31388" lon="-72.90268"/>
+<trkpt lat="-49.31348" lon="-72.90420"/>
+<trkpt lat="-49.31314" lon="-72.90502"/>
+<trkpt lat="-49.31303" lon="-72.90551"/>
+<trkpt lat="-49.31290" lon="-72.90560"/>
+<trkpt lat="-49.31251" lon="-72.90633"/>
+<trkpt lat="-49.31238" lon="-72.90694"/>
+<trkpt lat="-49.31225" lon="-72.90710"/>
+<trkpt lat="-49.31222" lon="-72.90734"/>
+<trkpt lat="-49.31160" lon="-72.90808"/>
+<trkpt lat="-49.31151" lon="-72.90823"/>
+<trkpt lat="-49.31150" lon="-72.90842"/>
+<trkpt lat="-49.31115" lon="-72.90890"/>
+<trkpt lat="-49.31095" lon="-72.90931"/>
+<trkpt lat="-49.31051" lon="-72.91104"/>
+<trkpt lat="-49.31071" lon="-72.91114"/>
+<trkpt lat="-49.31081" lon="-72.91146"/>
+<trkpt lat="-49.31074" lon="-72.91216"/>
+<trkpt lat="-49.31063" lon="-72.91255"/>
+<trkpt lat="-49.31069" lon="-72.91335"/>
+<trkpt lat="-49.31043" lon="-72.91351"/>
+<trkpt lat="-49.31008" lon="-72.91397"/>
+<trkpt lat="-49.30938" lon="-72.91446"/>
+<trkpt lat="-49.30887" lon="-72.91466"/>
+<trkpt lat="-49.30814" lon="-72.91519"/>
+<trkpt lat="-49.30772" lon="-72.91528"/>
+<trkpt lat="-49.30729" lon="-72.91517"/>
+<trkpt lat="-49.30681" lon="-72.91549"/>
+<trkpt lat="-49.30646" lon="-72.91588"/>
+<trkpt lat="-49.30610" lon="-72.91596"/>
+<trkpt lat="-49.30566" lon="-72.91644"/>
+<trkpt lat="-49.30537" lon="-72.91654"/>
+<trkpt lat="-49.30518" lon="-72.91697"/>
+<trkpt lat="-49.30513" lon="-72.91725"/>
+<trkpt lat="-49.30472" lon="-72.91756"/>
+<trkpt lat="-49.30464" lon="-72.91777"/>
+<trkpt lat="-49.30470" lon="-72.91838"/>
+<trkpt lat="-49.30412" lon="-72.91934"/>
+<trkpt lat="-49.30397" lon="-72.91984"/>
+<trkpt lat="-49.30356" lon="-72.92054"/>
+<trkpt lat="-49.30357" lon="-72.92117"/>
+<trkpt lat="-49.30330" lon="-72.92190"/>
+<trkpt lat="-49.30340" lon="-72.92214"/>
+<trkpt lat="-49.30345" lon="-72.92277"/>
+<trkpt lat="-49.30341" lon="-72.92329"/>
+<trkpt lat="-49.30344" lon="-72.92374"/>
+<trkpt lat="-49.30352" lon="-72.92382"/>
+<trkpt lat="-49.30340" lon="-72.92453"/>
+<trkpt lat="-49.30240" lon="-72.92621"/>
+<trkpt lat="-49.30244" lon="-72.92648"/>
+<trkpt lat="-49.30261" lon="-72.92689"/>
+<trkpt lat="-49.30303" lon="-72.92714"/>
+<trkpt lat="-49.30321" lon="-72.92756"/>
+<trkpt lat="-49.30336" lon="-72.92769"/>
+<trkpt lat="-49.30339" lon="-72.92801"/>
+<trkpt lat="-49.30350" lon="-72.92813"/>
+<trkpt lat="-49.30360" lon="-72.92849"/>
+<trkpt lat="-49.30301" lon="-72.92925"/>
+<trkpt lat="-49.30273" lon="-72.92937"/>
+<trkpt lat="-49.30267" lon="-72.92949"/>
+<trkpt lat="-49.30285" lon="-72.92968"/>
+</trkseg></trk></gpx>

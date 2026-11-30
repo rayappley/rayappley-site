@@ -11,7 +11,7 @@
       <p class="eyebrow">{{ guide.country }}{% if guide.walked %} · {{ guide.walked }}{% endif %}</p>
       <h3 class="guide-card-title">{{ guide.short_title | default: guide.title }}</h3>
       <p class="guide-card-summary">{{ guide.summary }}</p>
-      <p class="guide-card-facts">{% if guide.distance %}<span>{{ guide.distance }}</span>{% endif %}{% if guide.days %}<span>{{ guide.days }} {{ t.days }}</span>{% endif %}{% if guide.kind %}<span>{{ guide.kind }}</span>{% endif %}</p>
+      <p class="guide-card-facts">{% if guide.distance %}<span>{{ guide.distance }}</span>{% endif %}{% if guide.days %}{% unless guide.card_hide_days %}<span>{{ guide.days }} {{ t.days }}</span>{% endunless %}{% endif %}{% if guide.kind %}<span>{{ guide.kind }}</span>{% endif %}</p>
     </div>
   </a>
 </article>

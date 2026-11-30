@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Laguna Azul (Reserva Los Huemules)</name>
+<desc>Laguna Azul (Reserva Los Huemules), one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.21441" lon="-72.96117"><name>Start (approximate): Reserva Los Huemules</name></wpt>
+<wpt lat="-49.21520" lon="-72.98010"><name>Laguna Azul</name></wpt>
+<trk><name>Laguna Azul (Reserva Los Huemules)</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.21441" lon="-72.96117"/>
+<trkpt lat="-49.21418" lon="-72.96126"/>
+<trkpt lat="-49.21392" lon="-72.96200"/>
+<trkpt lat="-49.21384" lon="-72.96324"/>
+<trkpt lat="-49.21346" lon="-72.96394"/>
+<trkpt lat="-49.21301" lon="-72.96655"/>
+<trkpt lat="-49.21328" lon="-72.96651"/>
+<trkpt lat="-49.21362" lon="-72.96689"/>
+<trkpt lat="-49.21358" lon="-72.96802"/>
+<trkpt lat="-49.21366" lon="-72.96822"/>
+<trkpt lat="-49.21394" lon="-72.96869"/>
+<trkpt lat="-49.21433" lon="-72.96904"/>
+<trkpt lat="-49.21445" lon="-72.96937"/>
+<trkpt lat="-49.21477" lon="-72.96935"/>
+<trkpt lat="-49.21489" lon="-72.96998"/>
+<trkpt lat="-49.21538" lon="-72.97035"/>
+<trkpt lat="-49.21575" lon="-72.97038"/>
+<trkpt lat="-49.21598" lon="-72.97069"/>
+<trkpt lat="-49.21616" lon="-72.97066"/>
+<trkpt lat="-49.21628" lon="-72.97078"/>
+<trkpt lat="-49.21635" lon="-72.97100"/>
+<trkpt lat="-49.21624" lon="-72.97109"/>
+<trkpt lat="-49.21633" lon="-72.97123"/>
+<trkpt lat="-49.21623" lon="-72.97130"/>
+<trkpt lat="-49.21630" lon="-72.97137"/>
+<trkpt lat="-49.21629" lon="-72.97145"/>
+<trkpt lat="-49.21614" lon="-72.97154"/>
+<trkpt lat="-49.21630" lon="-72.97174"/>
+<trkpt lat="-49.21611" lon="-72.97188"/>
+<trkpt lat="-49.21639" lon="-72.97236"/>
+<trkpt lat="-49.21623" lon="-72.97287"/>
+<trkpt lat="-49.21624" lon="-72.97310"/>
+<trkpt lat="-49.21602" lon="-72.97338"/>
+<trkpt lat="-49.21603" lon="-72.97352"/>
+<trkpt lat="-49.21623" lon="-72.97390"/>
+<trkpt lat="-49.21621" lon="-72.97430"/>
+<trkpt lat="-49.21604" lon="-72.97469"/>
+<trkpt lat="-49.21553" lon="-72.97463"/>
+<trkpt lat="-49.21549" lon="-72.97478"/>
+<trkpt lat="-49.21584" lon="-72.97536"/>
+</trkseg></trk></gpx>

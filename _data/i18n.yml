@@ -17,6 +17,7 @@ en:
   by: By Réka
   walked_in: walked in
   last_updated: last updated
+  updated_label: Updated
   on_this_page: On this page
   trail_facts: Trail facts
   f_route: Route
@@ -48,6 +49,7 @@ hu:
   by: Réka
   walked_in: ott jártam
   last_updated: frissítve
+  updated_label: "Frissítve:"
   on_this_page: Ebben a cikkben
   trail_facts: A túra adatai
   f_route: Útvonal

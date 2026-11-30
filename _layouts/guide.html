@@ -7,7 +7,7 @@ layout: default
     <p class="eyebrow">{{ page.country }}{% if page.region %} · {{ page.region }}{% endif %}</p>
     <h1 class="guide-title">{{ page.title }}</h1>
     {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
-    <p class="byline">{% if page.byline %}{{ page.byline }}{% else %}{{ t.by }}{% if page.walked %} · {{ t.walked_in }} {{ page.walked }}{% endif %}{% if page.updated %} · {{ t.last_updated }} {{ page.updated }}{% endif %}{% endif %}</p>
+    {% if page.updated %}<p class="byline">{{ t.updated_label }} {{ page.updated }}</p>{% endif %}
   </header>
 
   {% if page.hero %}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Mirador del Torre</name>
+<desc>Mirador del Torre, one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.33128" lon="-72.89468"><name>Laguna Torre trailhead</name></wpt>
+<wpt lat="-49.33278" lon="-72.92710"><name>Mirador del Torre</name></wpt>
+<trk><name>Mirador del Torre</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.33128" lon="-72.89468"/>
+<trkpt lat="-49.33138" lon="-72.89522"/>
+<trkpt lat="-49.33175" lon="-72.89596"/>
+<trkpt lat="-49.33175" lon="-72.89652"/>
+<trkpt lat="-49.33197" lon="-72.89725"/>
+<trkpt lat="-49.33229" lon="-72.89791"/>
+<trkpt lat="-49.33302" lon="-72.89878"/>
+<trkpt lat="-49.33307" lon="-72.89905"/>
+<trkpt lat="-49.33354" lon="-72.89930"/>
+<trkpt lat="-49.33359" lon="-72.89945"/>
+<trkpt lat="-49.33400" lon="-72.89975"/>
+<trkpt lat="-49.33419" lon="-72.90007"/>
+<trkpt lat="-49.33432" lon="-72.90013"/>
+<trkpt lat="-49.33448" lon="-72.90050"/>
+<trkpt lat="-49.33466" lon="-72.90064"/>
+<trkpt lat="-49.33469" lon="-72.90081"/>
+<trkpt lat="-49.33487" lon="-72.90105"/>
+<trkpt lat="-49.33548" lon="-72.90142"/>
+<trkpt lat="-49.33566" lon="-72.90163"/>
+<trkpt lat="-49.33617" lon="-72.90279"/>
+<trkpt lat="-49.33619" lon="-72.90296"/>
+<trkpt lat="-49.33607" lon="-72.90356"/>
+<trkpt lat="-49.33612" lon="-72.90369"/>
+<trkpt lat="-49.33596" lon="-72.90371"/>
+<trkpt lat="-49.33606" lon="-72.90382"/>
+<trkpt lat="-49.33610" lon="-72.90435"/>
+<trkpt lat="-49.33599" lon="-72.90466"/>
+<trkpt lat="-49.33564" lon="-72.90520"/>
+<trkpt lat="-49.33538" lon="-72.90611"/>
+<trkpt lat="-49.33534" lon="-72.90663"/>
+<trkpt lat="-49.33524" lon="-72.90689"/>
+<trkpt lat="-49.33497" lon="-72.90731"/>
+<trkpt lat="-49.33479" lon="-72.90746"/>
+<trkpt lat="-49.33464" lon="-72.90775"/>
+<trkpt lat="-49.33453" lon="-72.90815"/>
+<trkpt lat="-49.33439" lon="-72.90812"/>
+<trkpt lat="-49.33389" lon="-72.90853"/>
+<trkpt lat="-49.33388" lon="-72.90872"/>
+<trkpt lat="-49.33364" lon="-72.90930"/>
+<trkpt lat="-49.33370" lon="-72.90943"/>
+<trkpt lat="-49.33363" lon="-72.90956"/>
+<trkpt lat="-49.33369" lon="-72.90991"/>
+<trkpt lat="-49.33369" lon="-72.91069"/>
+<trkpt lat="-49.33400" lon="-72.91158"/>
+<trkpt lat="-49.33396" lon="-72.91257"/>
+<trkpt lat="-49.33337" lon="-72.91353"/>
+<trkpt lat="-49.33320" lon="-72.91369"/>
+<trkpt lat="-49.33292" lon="-72.91441"/>
+<trkpt lat="-49.33290" lon="-72.91482"/>
+<trkpt lat="-49.33253" lon="-72.91649"/>
+<trkpt lat="-49.33232" lon="-72.91680"/>
+<trkpt lat="-49.33208" lon="-72.91752"/>
+<trkpt lat="-49.33181" lon="-72.91811"/>
+<trkpt lat="-49.33196" lon="-72.91835"/>
+<trkpt lat="-49.33226" lon="-72.91957"/>
+<trkpt lat="-49.33238" lon="-72.91985"/>
+<trkpt lat="-49.33248" lon="-72.92082"/>
+<trkpt lat="-49.33276" lon="-72.92146"/>
+<trkpt lat="-49.33275" lon="-72.92193"/>
+<trkpt lat="-49.33262" lon="-72.92234"/>
+<trkpt lat="-49.33249" lon="-72.92335"/>
+<trkpt lat="-49.33241" lon="-72.92355"/>
+<trkpt lat="-49.33238" lon="-72.92392"/>
+<trkpt lat="-49.33243" lon="-72.92421"/>
+<trkpt lat="-49.33225" lon="-72.92469"/>
+<trkpt lat="-49.33224" lon="-72.92495"/>
+<trkpt lat="-49.33238" lon="-72.92509"/>
+<trkpt lat="-49.33259" lon="-72.92565"/>
+<trkpt lat="-49.33262" lon="-72.92603"/>
+<trkpt lat="-49.33232" lon="-72.92677"/>
+<trkpt lat="-49.33233" lon="-72.92700"/>
+<trkpt lat="-49.33246" lon="-72.92734"/>
+<trkpt lat="-49.33261" lon="-72.92717"/>
+<trkpt lat="-49.33278" lon="-72.92710"/>
+</trkseg></trk></gpx>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Mirador Cascada Margarita</name>
+<desc>Mirador Cascada Margarita, one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.33128" lon="-72.89468"><name>Laguna Torre trailhead</name></wpt>
+<wpt lat="-49.33618" lon="-72.90434"><name>Mirador Cascada Margarita</name></wpt>
+<trk><name>Mirador Cascada Margarita</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.33128" lon="-72.89468"/>
+<trkpt lat="-49.33138" lon="-72.89522"/>
+<trkpt lat="-49.33175" lon="-72.89596"/>
+<trkpt lat="-49.33175" lon="-72.89652"/>
+<trkpt lat="-49.33197" lon="-72.89725"/>
+<trkpt lat="-49.33229" lon="-72.89791"/>
+<trkpt lat="-49.33302" lon="-72.89878"/>
+<trkpt lat="-49.33307" lon="-72.89905"/>
+<trkpt lat="-49.33335" lon="-72.89915"/>
+<trkpt lat="-49.33354" lon="-72.89930"/>
+<trkpt lat="-49.33359" lon="-72.89945"/>
+<trkpt lat="-49.33400" lon="-72.89975"/>
+<trkpt lat="-49.33419" lon="-72.90007"/>
+<trkpt lat="-49.33432" lon="-72.90013"/>
+<trkpt lat="-49.33448" lon="-72.90050"/>
+<trkpt lat="-49.33466" lon="-72.90064"/>
+<trkpt lat="-49.33469" lon="-72.90081"/>
+<trkpt lat="-49.33487" lon="-72.90105"/>
+<trkpt lat="-49.33548" lon="-72.90142"/>
+<trkpt lat="-49.33577" lon="-72.90181"/>
+<trkpt lat="-49.33617" lon="-72.90279"/>
+<trkpt lat="-49.33619" lon="-72.90296"/>
+<trkpt lat="-49.33607" lon="-72.90356"/>
+<trkpt lat="-49.33612" lon="-72.90369"/>
+<trkpt lat="-49.33596" lon="-72.90371"/>
+<trkpt lat="-49.33606" lon="-72.90382"/>
+<trkpt lat="-49.33610" lon="-72.90435"/>
+</trkseg></trk></gpx>

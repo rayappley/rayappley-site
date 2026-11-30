@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Glaciar Huemul (Lago del Desierto)</name>
+<desc>Glaciar Huemul (Lago del Desierto), one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.08291" lon="-72.89115"><name>Start: south end of Lago del Desierto</name></wpt>
+<wpt lat="-49.07200" lon="-72.90450"><name>Laguna Huemul</name></wpt>
+<trk><name>Glaciar Huemul (Lago del Desierto)</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.08291" lon="-72.89115"/>
+<trkpt lat="-49.08295" lon="-72.89128"/>
+<trkpt lat="-49.08256" lon="-72.89167"/>
+<trkpt lat="-49.08279" lon="-72.89191"/>
+<trkpt lat="-49.08313" lon="-72.89259"/>
+<trkpt lat="-49.08346" lon="-72.89296"/>
+<trkpt lat="-49.08346" lon="-72.89317"/>
+<trkpt lat="-49.08322" lon="-72.89388"/>
+<trkpt lat="-49.08237" lon="-72.89471"/>
+<trkpt lat="-49.08188" lon="-72.89533"/>
+<trkpt lat="-49.08136" lon="-72.89562"/>
+<trkpt lat="-49.08063" lon="-72.89649"/>
+<trkpt lat="-49.08042" lon="-72.89689"/>
+<trkpt lat="-49.08009" lon="-72.89727"/>
+<trkpt lat="-49.07992" lon="-72.89735"/>
+<trkpt lat="-49.07950" lon="-72.89712"/>
+<trkpt lat="-49.07923" lon="-72.89676"/>
+<trkpt lat="-49.07908" lon="-72.89670"/>
+<trkpt lat="-49.07854" lon="-72.89665"/>
+<trkpt lat="-49.07820" lon="-72.89725"/>
+<trkpt lat="-49.07762" lon="-72.89776"/>
+<trkpt lat="-49.07693" lon="-72.89785"/>
+<trkpt lat="-49.07682" lon="-72.89794"/>
+<trkpt lat="-49.07645" lon="-72.89847"/>
+<trkpt lat="-49.07634" lon="-72.89895"/>
+<trkpt lat="-49.07596" lon="-72.89973"/>
+<trkpt lat="-49.07558" lon="-72.89995"/>
+<trkpt lat="-49.07540" lon="-72.90014"/>
+<trkpt lat="-49.07532" lon="-72.90015"/>
+<trkpt lat="-49.07511" lon="-72.89994"/>
+<trkpt lat="-49.07477" lon="-72.89999"/>
+<trkpt lat="-49.07470" lon="-72.90045"/>
+<trkpt lat="-49.07405" lon="-72.90085"/>
+<trkpt lat="-49.07370" lon="-72.90136"/>
+<trkpt lat="-49.07350" lon="-72.90139"/>
+<trkpt lat="-49.07300" lon="-72.90105"/>
+<trkpt lat="-49.07276" lon="-72.90111"/>
+<trkpt lat="-49.07198" lon="-72.90171"/>
+</trkseg></trk></gpx>

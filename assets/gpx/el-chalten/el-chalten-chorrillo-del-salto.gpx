@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="rayappley.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>Chorrillo del Salto</name>
+<desc>Chorrillo del Salto, one way. From the El Chaltén trekking guide on rayappley.com. Trails change: check conditions with the park rangers before you go. Route data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), openstreetmap.org/copyright. GPX by rayappley.com.</desc>
+<author><name>rayappley</name><link href="https://rayappley.com"><text>rayappley.com</text></link></author>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://rayappley.com/guides/el-chalten/"><text>Your full trekking guide to El Chaltén</text></link>
+</metadata>
+<wpt lat="-49.32111" lon="-72.89454"><name>Fitz Roy trailhead (end of Av. San Martín)</name></wpt>
+<wpt lat="-49.29552" lon="-72.90771"><name>Chorrillo del Salto waterfall</name></wpt>
+<trk><name>Chorrillo del Salto</name><desc>one way</desc><trkseg>
+<trkpt lat="-49.32111" lon="-72.89454"/>
+<trkpt lat="-49.32028" lon="-72.89496"/>
+<trkpt lat="-49.31907" lon="-72.89519"/>
+<trkpt lat="-49.31841" lon="-72.89563"/>
+<trkpt lat="-49.31818" lon="-72.89560"/>
+<trkpt lat="-49.31778" lon="-72.89573"/>
+<trkpt lat="-49.31710" lon="-72.89558"/>
+<trkpt lat="-49.31659" lon="-72.89562"/>
+<trkpt lat="-49.31644" lon="-72.89587"/>
+<trkpt lat="-49.31625" lon="-72.89601"/>
+<trkpt lat="-49.31568" lon="-72.89700"/>
+<trkpt lat="-49.31548" lon="-72.89723"/>
+<trkpt lat="-49.31537" lon="-72.89723"/>
+<trkpt lat="-49.31512" lon="-72.89744"/>
+<trkpt lat="-49.31354" lon="-72.89791"/>
+<trkpt lat="-49.31143" lon="-72.89877"/>
+<trkpt lat="-49.31124" lon="-72.89892"/>
+<trkpt lat="-49.31069" lon="-72.89971"/>
+<trkpt lat="-49.30989" lon="-72.89887"/>
+<trkpt lat="-49.30977" lon="-72.89848"/>
+<trkpt lat="-49.30911" lon="-72.89816"/>
+<trkpt lat="-49.30897" lon="-72.89800"/>
+<trkpt lat="-49.30826" lon="-72.89806"/>
+<trkpt lat="-49.30817" lon="-72.89847"/>
+<trkpt lat="-49.30818" lon="-72.89876"/>
+<trkpt lat="-49.30781" lon="-72.89957"/>
+<trkpt lat="-49.30772" lon="-72.89999"/>
+<trkpt lat="-49.30754" lon="-72.90002"/>
+<trkpt lat="-49.30685" lon="-72.90063"/>
+<trkpt lat="-49.30633" lon="-72.90074"/>
+<trkpt lat="-49.30568" lon="-72.90151"/>
+<trkpt lat="-49.30479" lon="-72.90205"/>
+<trkpt lat="-49.30459" lon="-72.90259"/>
+<trkpt lat="-49.30378" lon="-72.90268"/>
+<trkpt lat="-49.30285" lon="-72.90316"/>
+<trkpt lat="-49.30234" lon="-72.90364"/>
+<trkpt lat="-49.30198" lon="-72.90371"/>
+<trkpt lat="-49.30133" lon="-72.90367"/>
+<trkpt lat="-49.30094" lon="-72.90341"/>
+<trkpt lat="-49.30049" lon="-72.90362"/>
+<trkpt lat="-49.29987" lon="-72.90362"/>
+<trkpt lat="-49.29964" lon="-72.90377"/>
+<trkpt lat="-49.29946" lon="-72.90408"/>
+<trkpt lat="-49.29904" lon="-72.90454"/>
+<trkpt lat="-49.29726" lon="-72.90559"/>
+<trkpt lat="-49.29655" lon="-72.90585"/>
+<trkpt lat="-49.29636" lon="-72.90601"/>
+<trkpt lat="-49.29631" lon="-72.90625"/>
+<trkpt lat="-49.29576" lon="-72.90678"/>
+<trkpt lat="-49.29565" lon="-72.90713"/>
+</trkseg></trk></gpx>
