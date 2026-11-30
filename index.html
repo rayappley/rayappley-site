@@ -10,7 +10,7 @@ image:
   alt: Mountain ridges in soft evening light
 ---
 {% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
-{% assign guides = site.guides | where: "lang", page.lang | sort: "order" %}
+{% assign guides = site.guides | where: "lang", page.lang | sort: "order" | reverse %}
 <section class="home-hero home-hero--image">
   <div class="home-hero-slides" aria-hidden="true">
     <img src="{{ '/assets/img/home/hero-mountains.jpg' | relative_url }}" alt="" width="2400" height="1500" fetchpriority="high">

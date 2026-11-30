@@ -175,6 +175,8 @@ def apply_filters(val, filters, ctx):
         elif name == "sort":
             key = ctx.lookup(arg)
             val = sorted(val or [], key=lambda d: d.get(key, 0))
+        elif name == "reverse":
+            val = list(reversed(val or []))
         elif name == "group_by":
             key = ctx.lookup(arg)
             groups = []

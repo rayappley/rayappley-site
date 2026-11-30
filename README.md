@@ -37,7 +37,7 @@ Amíg a `_config.yml`-ben `launched: false` áll, a keresők nem indexelik az ol
 2. A fájl tetején, a `---` jelek között vannak az adatok (cím, ország, táv, napok, borítókép stb.). Amit nem tudsz, azt töröld ki: a sor eltűnik az oldalról.
    - `published: false` = a cikk nem jelenik meg az oldalon. Most így van rejtve a WHW és a Svaneti vázlat.
    - `hero:` a borítókép, `card_image:` a kártyakép a főoldalon (ha nincs, a borítókép lesz). Ha egyik sincs, a cikk kép nélkül jelenik meg.
-3. `order:` adja a sorrendet (időrendben haladunk).
+3. `order:` adja a sorrendet: a nagyobb szám kerül előre (bal felülre), úgyhogy az új cikk mindig a legnagyobb számot kapja. A `summary:` (a kártya alszövege) 150–170 karakter legyen szóközökkel, hogy a kártyák egyforma magasak maradjanak.
 4. `status: draft` piros „Work in progress” sávot tesz a cikk tetejére. Ha kész, töröld ki.
 5. Alatta jön a szöveg Markdownban: `## Alcím`, `**félkövér**`, `- lista`, táblázat `|` jelekkel.
 

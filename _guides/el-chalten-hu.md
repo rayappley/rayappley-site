@@ -12,7 +12,7 @@ country: Argentína
 region: El Chaltén
 walked: 2026. október–november
 updated: 2026. november
-summary: "Minden túra El Chaltén környékén, amihez nem kell mászófelszerelés, hossz szerint csoportosítva: mi kell hozzájuk (parkbelépő, transzfer, regisztráció vagy vezető), melyiket csináltuk meg, és hol érdemes vásárolni, enni és mosni a városban."
+summary: "Minden túra El Chaltén környékén, amihez nem kell mászófelszerelés, hossz szerint: mi kell hozzájuk, melyiket csináltuk meg, és hol érdemes vásárolni, enni és mosni."
 description: "Az összes nem technikás túra El Chaltén környékén hossz szerint, parkbelépő-árakkal, kempingekkel és transzferekkel, plusz tippek kajához, mosodához és szálláshoz."
 route: "20 túra a városból, Río Eléctricóból és a Lago del Desiertótól"
 distance: "Egyórás sétáktól a négynapos körtúráig"

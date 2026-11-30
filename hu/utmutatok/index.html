@@ -6,7 +6,7 @@ alt_url: /guides/
 description: Túraútmutatók olyan útvonalakról, amiket magam jártam be.
 ---
 {% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
-{% assign guides = site.guides | where: "lang", page.lang | sort: "order" %}
+{% assign guides = site.guides | where: "lang", page.lang | sort: "order" | reverse %}
 <div class="wrap page">
   <header class="page-head">
     <h1 class="page-title">Útmutatók</h1>

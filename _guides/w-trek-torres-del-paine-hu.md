@@ -12,7 +12,7 @@ country: Chile
 region: Torres del Paine
 walked: 2026. október
 updated: 2026. november
-summary: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: napról napra az útvonal, a kempingek, amiket foglaltunk, mennyibe került, és mit csinálnék másképp."
+summary: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: napról napra az útvonal, a lefoglalt kempingek, mennyibe került, és mit csinálnék másképp."
 description: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: útiterv napról napra, kempingek, záróidők és a valós költségek."
 route: "Central → Paine Grande, keletről nyugatra"
 distance: 77 km

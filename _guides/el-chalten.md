@@ -10,7 +10,7 @@ country: Argentina
 region: El Chaltén
 walked: October–November 2026
 updated: November 2026
-summary: "Every hike around El Chaltén you can do without climbing gear, sorted by length: what each one needs (park ticket, transfer, registration or a guide), which ones we did, and where to shop, eat and do laundry in town."
+summary: "Every hike around El Chaltén you can do without climbing gear, sorted by length: what each one needs, which ones we did, and where to shop, eat and do laundry in town."
 description: "All the non-technical hikes around El Chaltén, sorted by length, with park ticket prices, campsites and transfers, plus our tips for food, laundry and where to stay."
 route: "20 hikes from town, Río Eléctrico and Lago del Desierto"
 distance: "From 1-hour walks to a 4-day trek"

@@ -1,4 +1,4 @@
-{% assign guides = site.guides | where: "lang", page.lang | sort: "order" %}
+{% assign guides = site.guides | where: "lang", page.lang | sort: "order" | reverse %}
 <section class="more-guides" aria-labelledby="more-title">
   <div class="wrap">
     <h2 class="section-title" id="more-title">{{ t.more_guides }}</h2>
