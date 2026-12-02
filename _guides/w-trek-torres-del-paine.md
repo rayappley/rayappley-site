@@ -10,6 +10,8 @@ country: Chile
 region: Torres del Paine
 walked: October 2026
 updated: November 2026
+date: 2026-11-12
+last_modified_at: 2026-11-12
 summary: "How we hiked the W Trek in Torres del Paine in 5 days, without a guide: our day-by-day itinerary, the campsites we booked, what it cost, and what I'd do differently."
 description: "How we hiked the W Trek in Torres del Paine in 5 days without a guide: day-by-day itinerary, campsites, trail cut-off times and what it really cost."
 route: "Central → Paine Grande, east to west"
