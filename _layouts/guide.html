@@ -8,6 +8,7 @@ layout: default
     <h1 class="guide-title">{{ page.title }}</h1>
     {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
     {% if page.updated %}<p class="byline">{{ t.updated_label }} {{ page.updated }}</p>{% endif %}
+    {% if page.affiliate %}<p class="affiliate-note">{{ t.affiliate_note }}</p>{% endif %}
   </header>
 
   {% if page.hero %}

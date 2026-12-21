@@ -13,7 +13,8 @@ region: Torres del Paine
 walked: 2026. október
 updated: 2026. november
 date: 2026-11-12
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-21
+affiliate: true
 summary: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: napról napra az útvonal, a lefoglalt kempingek, mennyibe került, és mit csinálnék másképp."
 description: "Így jártuk be a W Treket Torres del Painében 5 nap alatt, vezető nélkül: útiterv napról napra, kempingek, záróidők és a valós költségek."
 route: "Central → Paine Grande, keletről nyugatra"
@@ -192,6 +193,12 @@ Puerto Natalesbe a legtöbben busszal érkeznek Punta Arenasból vagy El Calafat
 1. Katamarán Paine Grandéból a Lago Pehoén át Pudetóig. 56 000 CLP volt kettőnknek. A kikötőben csak készpénzzel fizethetsz, vagy előre [megveheted online](https://catamaranpehoe.com/). Októberben csak napi kétszer járt, főszezonban több járat van, úgyhogy nézd meg az aktuális menetrendet.
 2. Busz Pudetóból vissza Puerto Natalesbe. A miénk 19:30-kor indult, 22 dollár fejenként.
 
+### Hol aludj Puerto Natalesben?
+
+Mi is, mint a legtöbben, a túra előtt és után Puerto Natalesben aludtunk. Az alábbi térképen a város szállásait látod, aktuális árakkal.
+
+{% include stay22-map.html src="https://www.stay22.com/embed/6b2948303af9d259558df141" title="Szállások térképe Puerto Natalesben (Stay22)" caption="A térkép a Stay22-é, a szállásokat és az árakat foglalóoldalakról mutatja. Ezekben nem aludtunk, úgyhogy ez nem ajánlás." %}
+
 ## Mennyibe kerül a W Trek?
 
 Nekünk a W Trek fejenként kb. 310 dollárba (kb. 100 000 Ft) került 5 napra, felszerelés nélkül. Ennyit fizettünk:
@@ -214,6 +221,8 @@ Nekünk a W Trek fejenként kb. 310 dollárba (kb. 100 000 Ft) került 5 napra, 
 A Las Torres kempingjei (Central, Francés) a drágák: 40 dollár fejenként, szemben a Vertice-féle 11–13 dollárral. Ha ott sátrat bérelsz vagy refugióban alszol, az sokkal többe kerül.
 
 Nincs benne: a plusz éjszakánk Greyben (11 dollár), a túrabot és a microspike (71 dollár fejenként) és a gázpalack (4 dollár). A pesót kb. 984 CLP/USD, a forintot kb. 329 Ft/USD árfolyamon számoltam (2026. november).
+
+A biztosítás sincs benne a táblázatban. Az egész útra a <a href="https://safetywing.com/nomad-insurance?referenceID=26592923&campaign=blog&utm_campaign=blog" rel="sponsored noopener" target="_blank">Nomad Insurance by SafetyWing</a> nevű utazási egészségbiztosítást használjuk.
 
 Jó tudni: legyen nálad chilei peso készpénzben. A shuttle és a katamarán (ha a kikötőben veszed a jegyet) csak készpénzt fogad el. Minden mást kártyával tudtunk fizetni.
 

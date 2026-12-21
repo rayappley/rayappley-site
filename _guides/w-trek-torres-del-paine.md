@@ -11,7 +11,8 @@ region: Torres del Paine
 walked: October 2026
 updated: November 2026
 date: 2026-11-12
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-21
+affiliate: true
 summary: "How we hiked the W Trek in Torres del Paine in 5 days, without a guide: our day-by-day itinerary, the campsites we booked, what it cost, and what I'd do differently."
 description: "How we hiked the W Trek in Torres del Paine in 5 days without a guide: day-by-day itinerary, campsites, trail cut-off times and what it really cost."
 route: "Central → Paine Grande, east to west"
@@ -190,6 +191,12 @@ To get to Puerto Natales, most people take a bus from Punta Arenas or El Calafat
 1. Catamaran from Paine Grande across Lago Pehoé to Pudeto. 56,000 CLP for the two of us. At the dock it's cash only, or you can [buy the ticket online](https://catamaranpehoe.com/) in advance. In October it only ran twice a day. In high season there are more sailings, so check the current timetable.
 2. Bus from Pudeto back to Puerto Natales. Ours left at 19:30, $22 per person.
 
+### Where to stay in Puerto Natales
+
+Like most people, we slept in Puerto Natales before and after the trek. The map below shows places to stay in town, with current prices.
+
+{% include stay22-map.html src="https://www.stay22.com/embed/6b2948303af9d259558df141" title="Map of places to stay in Puerto Natales (Stay22)" caption="Map by Stay22, with places and prices from booking sites. We haven't stayed at these ourselves, so it's not a recommendation." %}
+
 ## How much does the W Trek cost?
 
 The W Trek cost us around $310 per person for 5 days, without gear. This is what we paid:
@@ -212,6 +219,8 @@ The W Trek cost us around $310 per person for 5 days, without gear. This is what
 The Las Torres campsites (Central, Francés) are the expensive ones: $40 per person, compared with $11–13 at the Vertice ones. Renting a tent there or sleeping in a refugio costs a lot more.
 
 Not included: our extra night at Grey ($11), trekking poles and microspikes ($71 per person) and the gas canister ($4). Pesos are converted at about 984 CLP to the dollar (November 2026).
+
+Insurance isn't in the table either. For the whole trip, we use <a href="https://safetywing.com/nomad-insurance?referenceID=26592923&campaign=blog&utm_campaign=blog" rel="sponsored noopener" target="_blank">Nomad Insurance by SafetyWing</a> as our travel medical insurance.
 
 Good to know: bring some Chilean pesos in cash. The shuttle and the catamaran (if you buy the ticket at the dock) only take cash. Everything else we could pay by card.
 

@@ -11,7 +11,8 @@ region: El Chaltén
 walked: October–November 2026
 updated: November 2026
 date: 2026-11-30
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-21
+affiliate: true
 summary: "Every hike around El Chaltén you can do without climbing gear, sorted by length: what each one needs, which ones we did, and where to shop, eat and do laundry in town."
 description: "All the non-technical hikes around El Chaltén, sorted by length, with park ticket prices, campsites and transfers, plus our tips for food, laundry and where to stay."
 route: "20 hikes from town, Río Eléctrico and Lago del Desierto"
@@ -262,6 +263,7 @@ Most of this is easier (and cheaper) in El Calafate or online, so sort it out be
 - **Transfer:** El Chaltén is about 3 hours from El Calafate by road. We booked a door-to-door transfer with [Nomades](https://nomades.com): 116,000 ARS for the two of us. They picked us up at our place in El Calafate and dropped us off at our accommodation in El Chaltén.
 - **Campsites:** for a multi-day trek, book the park campsites (Laguna Capri, Poincenot and De Agostini) on the [Amigos del PN Los Glaciares website](https://amigospnlosglaciares.org/campamentos/). We paid 30,000 ARS per person per night. Nobody actually checked our booking, but it's the rule, so book anyway.
 - **Offline maps and GPX:** while you still have good Wi-Fi, download the area in Maps.me (or your hiking app) and the GPX files from this guide.
+- **Insurance:** for the whole trip, we use <a href="https://safetywing.com/nomad-insurance?referenceID=26592923&campaign=blog&utm_campaign=blog" rel="sponsored noopener" target="_blank">Nomad Insurance by SafetyWing</a> as our travel medical insurance.
 
 ### Park ticket: prices and which one to buy
 
@@ -319,12 +321,16 @@ We used Lavandería Las Manos: 18,000 ARS per load.
 
 We stayed in a lot of places in El Chaltén, and all of them in exchange for photography work, so we didn't pay for these stays. We'd honestly recommend every one of them, and they cover quite a range of budgets:
 
-- **Nothofagus Bed & Breakfast:** small and charming, very calm, with a family feel and a delicious breakfast.
-- **Yellow House Cottage:** hostel-style, but much cleaner, friendlier and more livable than a typical hostel.
-- **EH Aparts:** newly renovated, fully equipped apartments.
-- **Destino Sur:** the pricier option, a mountain hotel with a lovely wellness area (jacuzzi and sauna), and its restaurant is brilliant.
-- **Aizeder EcoContainer:** 16 km out of town towards Río Eléctrico, in the middle of nature. Really well equipped, with an amazing view.
-- **Hostería El Pilar:** a family-run place, tucked away and quiet, in nature. It felt like a real home. It's right at the start of the El Pilar trail to the Piedras Blancas viewpoint and Poincenot.
+- **<a href="https://booking.stay22.com/rayappley/DGcLHlhP6W" rel="sponsored noopener" target="_blank">Nothofagus Bed &amp; Breakfast</a>:** small and charming, very calm, with a family feel and a delicious breakfast.
+- **<a href="https://booking.stay22.com/rayappley/nGxe7JXeE2" rel="sponsored noopener" target="_blank">Yellow House Cottage</a>:** hostel-style, but much cleaner, friendlier and more livable than a typical hostel.
+- **<a href="https://booking.stay22.com/rayappley/Bq2U2qZzSu" rel="sponsored noopener" target="_blank">EH Aparts</a>:** newly renovated, fully equipped apartments.
+- **<a href="https://booking.stay22.com/rayappley/Bvd4dWRrJW" rel="sponsored noopener" target="_blank">Destino Sur</a>:** the pricier option, a mountain hotel with a lovely wellness area (jacuzzi and sauna), and its restaurant is brilliant.
+- **<a href="https://booking.stay22.com/rayappley/XXN0ad4z9u" rel="sponsored noopener" target="_blank">Aizeder EcoContainer</a>:** 16 km out of town towards Río Eléctrico, in the middle of nature. Really well equipped, with an amazing view.
+- **<a href="https://booking.stay22.com/rayappley/3ay41SuOCl" rel="sponsored noopener" target="_blank">Hostería El Pilar</a>:** a family-run place, tucked away and quiet, in nature. It felt like a real home. It's right at the start of the El Pilar trail to the Piedras Blancas viewpoint and Poincenot.
+
+If none of these suit you, the map below shows other places to stay in town, with current prices.
+
+{% include stay22-map.html src="https://www.stay22.com/embed/6b2948003af9d259558df039" title="Map of places to stay in El Chaltén (Stay22)" caption="Map by Stay22, with places and prices from booking sites. We haven't stayed at most of these ourselves: our own stays are the ones listed above." %}
 
 ## When is the best time to hike in El Chaltén?
 

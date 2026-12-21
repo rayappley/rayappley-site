@@ -5,9 +5,9 @@ alt_url: /privacy/
 description: Hogyan kezeli az adataidat a rayappley oldal.
 ---
 
-_Utoljára frissítve: 2026. november_
+_Utoljára frissítve: 2026. december_
 
-Ezt az oldalt Réka (rayappley) működteti. Ez egy egyszerű blog: nincs regisztráció, hozzászólás, hírlevél, kapcsolatfelvételi űrlap vagy hirdetés, és az oldal nem használ sütiket. A látogatásokat csak egy sütimentes statisztikai eszközzel számolom (lásd lent).
+Ezt az oldalt Réka (rayappley) működteti. Ez egy egyszerű blog: nincs regisztráció, hozzászólás, hírlevél, kapcsolatfelvételi űrlap vagy hirdetés, és maga az oldal nem állít be sütiket (a Stay22 szállástérképei beállíthatnak, lásd lent). A látogatásokat csak egy sütimentes statisztikai eszközzel számolom (lásd lent).
 
 ## Milyen adatok keletkeznek, amikor meglátogatod az oldalt?
 
@@ -15,6 +15,11 @@ Ezt az oldalt Réka (rayappley) működteti. Ez egy egyszerű blog: nincs regisz
 - **Látogatottsági statisztika.** A Cloudflare Web Analytics segítségével látom, hányan járnak az oldalon, és melyik oldalakat olvassák. Nem használ sütiket, és semmit nem tárol az eszközödön, és nem követ más oldalakon. A Cloudflare technikai adatokat kap, például az IP-címedet, a böngésződet, a megnyitott oldalt és azt, hogy honnan érkeztél, nekem pedig csak névtelen, összesített számokat mutat. Lásd a [Cloudflare adatvédelmi irányelveit](https://www.cloudflare.com/privacypolicy/) (angolul).
 
 Én csak ezeket az összesített számokat látom. Semmi olyat nem látok és nem tárolok, ami alapján azonosítani lehetne téged.
+
+## Szállástérképek és affiliate linkek
+
+- **Szállástérképek.** Egyes útmutatókban a Stay22 szállástérképe is szerepel. A térkép akkor töltődik be a Stay22 szervereiről, amikor odagörgetsz, ezért a Stay22 technikai adatokat kap, például az IP-címedet és a böngésződet, és sütiket vagy hasonló technológiákat is használhat. Lásd a [Stay22 adatvédelmi irányelveit](https://lando.stay22.com/privacy) (angolul).
+- **Affiliate linkek.** Egyes linkek (például a Stay22-n keresztül a Booking.com-ra vagy a SafetyWingre mutatók) affiliate linkek. Ha rájuk kattintasz, a partner látja, hogy erről az oldalról érkeztél, általában egy süti vagy a linkben lévő kód alapján, így jutalékot kaphatok, ha foglalsz. Én csak olyasmit látok, mint a kattintások és a foglalások száma, a nevedet és az elérhetőségeidet nem. Lásd a [SafetyWing adatvédelmi irányelveit](https://safetywing.com/privacy-policy) (angolul).
 
 ## Linkek más oldalakra
 

@@ -18,6 +18,7 @@ en:
   walked_in: walked in
   last_updated: last updated
   updated_label: Updated
+  affiliate_note: "Some links in this guide are affiliate links. If you book through them, I earn a small commission at no extra cost to you. I only link things I've actually used."
   on_this_page: On this page
   trail_facts: Trail facts
   f_route: Route
@@ -50,6 +51,7 @@ hu:
   walked_in: ott jártam
   last_updated: frissítve
   updated_label: "Frissítve:"
+  affiliate_note: "A cikkben van néhány affiliate link. Ha ezeken keresztül foglalsz, kapok egy kis jutalékot, neked ez nem kerül többe. Csak olyat linkelek, amit tényleg használtam."
   on_this_page: Ebben a cikkben
   trail_facts: A túra adatai
   f_route: Útvonal

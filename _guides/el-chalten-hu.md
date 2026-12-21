@@ -13,7 +13,8 @@ region: El Chaltén
 walked: 2026. október–november
 updated: 2026. november
 date: 2026-11-30
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-21
+affiliate: true
 summary: "Minden túra El Chaltén környékén, amihez nem kell mászófelszerelés, hossz szerint: mi kell hozzájuk, melyiket csináltuk meg, és hol érdemes vásárolni, enni és mosni."
 description: "Az összes nem technikás túra El Chaltén környékén hossz szerint, parkbelépő-árakkal, kempingekkel és transzferekkel, plusz tippek kajához, mosodához és szálláshoz."
 route: "20 túra a városból, Río Eléctricóból és a Lago del Desiertótól"
@@ -265,6 +266,7 @@ Ezek nagy részét El Calafatéban vagy online egyszerűbb (és olcsóbb) elint�
 - **Transzfer:** El Chaltén El Calafatéból kb. 3 óra autóval. Mi háztól házig transzferrel mentünk a [Nomadesszel](https://nomades.com): kettőnknek 116 000 peso volt. El Calafatéban a szállásunkon vettek fel, és El Chalténban a szállásunknál tettek ki.
 - **Kempingek:** ha többnapos túrára mész, foglald le előre a park kempingjeit (Laguna Capri, Poincenot és De Agostini) az [Amigos del PN Los Glaciares honlapján](https://amigospnlosglaciares.org/campamentos/). Mi fejenként és éjszakánként 30 000 pesót fizettünk. A foglalásunkat egyébként senki nem ellenőrizte, de ez a szabály, úgyhogy inkább foglalj.
 - **Offline térkép és GPX:** amíg jó a wifi, töltsd le a környéket a Maps.me-be (vagy a saját túraappodba), és ebből az útmutatóból a GPX-eket.
+- **Biztosítás:** az egész útra a <a href="https://safetywing.com/nomad-insurance?referenceID=26592923&campaign=blog&utm_campaign=blog" rel="sponsored noopener" target="_blank">Nomad Insurance by SafetyWing</a> nevű utazási egészségbiztosítást használjuk.
 
 ### Parkbelépő: árak, és melyiket érdemes megvásárolni
 
@@ -322,12 +324,16 @@ Mi a Lavandería Las Manost használtuk, egy adag 18 000 peso volt.
 
 El Chalténban sok helyen aludtunk, mindenhol fotózásért cserébe, vagyis ezekért a szállásokért nem fizettünk. Jó szívvel ajánljuk mindegyiket, és mind különböző büdzséhez passzol:
 
-- **Nothofagus Bed & Breakfast:** kicsi és bájos, nagyon nyugodt, családias hangulatú, finom reggelivel.
-- **Yellow House Cottage:** hostelszerű, de sokkal tisztább, kedvesebb és élhetőbb, mint egy átlagos hostel.
-- **EH Aparts:** frissen felújított, teljesen felszerelt apartmanok.
-- **Destino Sur:** a drágább választás, hegyi hotel szuper wellnessrészleggel (jakuzzi és szauna), és zseniális az étterme.
-- **Aizeder EcoContainer:** 16 km-re a várostól, Río Eléctrico felé, a természet közepén. Nagyon jól felszerelt, és csodás a kilátás.
-- **Hostería El Pilar:** családi szállás, eldugott és csendes, a természetben. Igazi kis otthon. Rögtön az El Pilar-ösvény elejénél van, ami a Piedras Blancas-kilátóhoz és Poincenot-ba visz.
+- **<a href="https://booking.stay22.com/rayappley/DGcLHlhP6W" rel="sponsored noopener" target="_blank">Nothofagus Bed &amp; Breakfast</a>:** kicsi és bájos, nagyon nyugodt, családias hangulatú, finom reggelivel.
+- **<a href="https://booking.stay22.com/rayappley/nGxe7JXeE2" rel="sponsored noopener" target="_blank">Yellow House Cottage</a>:** hostelszerű, de sokkal tisztább, kedvesebb és élhetőbb, mint egy átlagos hostel.
+- **<a href="https://booking.stay22.com/rayappley/Bq2U2qZzSu" rel="sponsored noopener" target="_blank">EH Aparts</a>:** frissen felújított, teljesen felszerelt apartmanok.
+- **<a href="https://booking.stay22.com/rayappley/Bvd4dWRrJW" rel="sponsored noopener" target="_blank">Destino Sur</a>:** a drágább választás, hegyi hotel szuper wellnessrészleggel (jakuzzi és szauna), és zseniális az étterme.
+- **<a href="https://booking.stay22.com/rayappley/XXN0ad4z9u" rel="sponsored noopener" target="_blank">Aizeder EcoContainer</a>:** 16 km-re a várostól, Río Eléctrico felé, a természet közepén. Nagyon jól felszerelt, és csodás a kilátás.
+- **<a href="https://booking.stay22.com/rayappley/3ay41SuOCl" rel="sponsored noopener" target="_blank">Hostería El Pilar</a>:** családi szállás, eldugott és csendes, a természetben. Igazi kis otthon. Rögtön az El Pilar-ösvény elejénél van, ami a Piedras Blancas-kilátóhoz és Poincenot-ba visz.
+
+Ha ezek közül egyik sem passzol, az alábbi térképen további szállásokat találsz a városban, aktuális árakkal.
+
+{% include stay22-map.html src="https://www.stay22.com/embed/6b2948003af9d259558df039" title="Szállások térképe El Chalténban (Stay22)" caption="A térkép a Stay22-é, a szállásokat és az árakat foglalóoldalakról mutatja. A legtöbbjükben nem jártunk: a saját szállásaink a fenti listában vannak." %}
 
 ## Mikor a legjobb túrázni El Chalténban?
 
