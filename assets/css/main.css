@@ -512,3 +512,25 @@ body { min-height: 100vh; display: flex; flex-direction: column; }
 .stay-map iframe { display: block; width: 100%; max-width: 100%; height: 428px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
 .stay-map figcaption { font-size: var(--step--1); color: var(--ink-soft); margin-top: 8px; }
 @media (max-width: 600px) { .stay-map iframe { height: 380px; } }
+
+/* Tall route map (Carretera Austral): land, border, bus lines */
+.route-land { fill: var(--paper); }
+.route-figure--band .route-land { fill: var(--band); }
+.route-border { fill: none; stroke: currentColor; stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.35; }
+.route-bus { stroke-dasharray: 6 5; }
+.route-country { letter-spacing: 0.15em; }
+.route-map--tall .route-line { stroke-width: 2.5; }
+.route-map--tall .route-bus { stroke-dasharray: 5 4; }
+.route-map--tall .route-boat { stroke-width: 3; stroke-dasharray: 0.5 5.5; }
+.route-map--tall .route-stop circle { stroke-width: 2.5; }
+.route-map--tall .route-stop text { font-size: 12.5px; paint-order: stroke; stroke: var(--band); stroke-width: 3px; stroke-linejoin: round; }
+.route-map--tall .route-water-label { font-size: 10px; }
+.route-figure--tall { max-width: 340px; margin-inline: auto; }
+@media (min-width: 900px) {
+  .route-figure--tall { float: right; width: 340px; margin: 6px 0 24px 28px; }
+  .prose h2 { clear: both; }
+}
+.route-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 6px; }
+.route-legend > span { display: inline-flex; align-items: center; gap: 6px; }
+.route-legend svg { width: 28px; height: 8px; overflow: visible; flex: none; }
+.route-figure--tall ~ .photo { display: flow-root; }

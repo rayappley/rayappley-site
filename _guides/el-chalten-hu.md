@@ -39,7 +39,6 @@ image:
   height: 630
   alt: A napkeltekor vörösen izzó Fitz Roy
 hero_alt: "A Fitz Roy és a szomszédos csúcsok vörösen izzanak napkeltekor a havas lejtők fölött"
-hero_caption: "A Fitz Roy napkeltekor"
 ---
 
 ## El Chalténról röviden

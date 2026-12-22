@@ -36,7 +36,6 @@ image:
   height: 630
   alt: Fitz Roy glowing red at sunrise
 hero_alt: "Fitz Roy and its neighboring peaks glowing red at sunrise above snowy slopes"
-hero_caption: "Fitz Roy at sunrise"
 ---
 
 ## El Chaltén in short

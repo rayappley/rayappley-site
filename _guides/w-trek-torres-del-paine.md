@@ -30,7 +30,6 @@ image:
   height: 630
   alt: The three granite towers above the lake at Base de las Torres
 hero_alt: "The three granite towers of Torres del Paine above the lake at Base de las Torres"
-hero_caption: "Base de las Torres, day 1"
 ---
 
 ## What is the W Trek?

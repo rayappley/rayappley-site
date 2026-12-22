@@ -18,7 +18,6 @@ high_point: Chkhunderi Pass, 2,722 m
 sleep: Guesthouses in every village, plus camping
 hero: /assets/img/placeholder-svaneti.svg
 hero_alt: "Placeholder for a Svaneti photo"
-hero_caption: "Photo to come: Svan towers above the trail."
 map_status: In progress
 map_title: Svaneti offline map
 map_text: "Water, camp spots, guesthouses and river crossings along the whole trail, for maps.me, Organic Maps or Gaia GPS."

@@ -32,7 +32,6 @@ image:
   height: 630
   alt: A három gránittorony a tó fölött a Base de las Torresnél
 hero_alt: "Torres del Paine három gránittornya a tó fölött a Base de las Torresnél"
-hero_caption: "Base de las Torres, 1. nap"
 ---
 
 ## Mi az a W Trek?

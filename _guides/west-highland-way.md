@@ -19,7 +19,6 @@ best_months: May or September (fewer midges)
 permits: "Loch Lomond camping zones need a permit in season (TBC for 2027)"
 hero: /assets/img/placeholder-whw.svg
 hero_alt: "Placeholder for a West Highland Way photo"
-hero_caption: "Photo to come: the view towards Buachaille Etive Mòr from my day 5 camp."
 ---
 
 ## The short version

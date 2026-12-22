@@ -14,7 +14,6 @@ layout: default
   {% if page.hero %}
   <figure class="guide-hero wrap">
     <img src="{{ page.hero | relative_url }}" alt="{{ page.hero_alt }}" width="1800" height="1000">
-    {% if page.hero_caption %}<figcaption>{{ page.hero_caption }}</figcaption>{% endif %}
   </figure>
   {% endif %}
 
@@ -24,7 +23,7 @@ layout: default
 
   <div class="wrap guide-body">
     <aside class="facts" aria-labelledby="facts-title">
-      <h2 class="facts-title" id="facts-title">{{ t.trail_facts }}</h2>
+      <h2 class="facts-title" id="facts-title">{{ page.facts_title | default: t.trail_facts }}</h2>
       <dl class="facts-list">
         {% if page.route %}<div><dt>{{ t.f_route }}</dt><dd>{{ page.route }}</dd></div>{% endif %}
         {% if page.distance %}<div><dt>{{ t.f_distance }}</dt><dd>{{ page.distance }}</dd></div>{% endif %}
